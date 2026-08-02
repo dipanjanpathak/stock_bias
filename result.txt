@@ -1,0 +1,155 @@
+(.venv) PS D:\Trading log\Research> & "d:\Trading log\Research\.venv\Scripts\python.exe" "d:/Trading log/Research/Bias_backtest.py"
+Daily   : 150
+Weekly  : 20
+4H      : 100
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-28 20:00:00
+{
+    "4_hour_bias": "Bearish",
+    "confidence": 62,
+    "today_daily_bias": "Bearish",
+    "safe_target": "4008-3998",
+    "invalidation": "4050",
+    "action": "Sell",
+    "reason": "Weekly remains range-bound after a broader downtrend. Daily is red and pressing lower. On 4H, structure is bearish with successive lower highs/lows; the 12:00 bounce after sweeping 4006 failed at ~4042 and the 16:00 candle closed back near 4022, suggesting another run on 4006/4000 liquidity. Bias invalid if price reclaims and closes above 4046-4050 supply.",
+    "prediction_time": "20:00",
+    "analysis_date": "2026-07-28",
+    "analysis_time": "16:00",
+    "prediction_date": "2026-07-28"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 00:00:00
+{
+    "4_hour_bias": "Bearish",
+    "confidence": 66,
+    "today_daily_bias": "Bearish",
+    "safe_target": "4006-4012",
+    "invalidation": "4048",
+    "action": "Short",
+    "reason": "Weekly range-bound; Daily momentum turned down last two sessions. 4H shows consistent lower highs and a failed bounce after sweeping 4006, suggesting draw on liquidity toward 4006/4000. Bias invalid if price reclaims the 4H swing high near 4046-4048.",
+    "prediction_time": "00:00",
+    "analysis_date": "2026-07-28",
+    "analysis_time": "20:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 04:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 58,
+    "today_daily_bias": "Bearish",
+    "safe_target": "4028-4040",
+    "invalidation": "4005",
+    "action": "Buy",
+    "reason": "Weekly and Daily remain bearish, but the last 4H candle marginally swept yesterday\u2019s low (4006.45 -> 4006.2) and closed back above 4018, suggesting a short-term liquidity grab and likely retracement into the nearby 4H imbalance/mitigation zone at 4028-4040 before any further downside.",
+    "prediction_time": "04:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "00:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 08:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 66,
+    "today_daily_bias": "Bullish",
+    "safe_target": "4048-4058",
+    "invalidation": "4005",
+    "action": "Buy",
+    "reason": "Weekly in range 3990-4110; Daily printed selloff into 4006 area; 4H swept prior lows (~4006) at 00:00, then showed bullish displacement and close up to the 4040 area. Expect continuation to take buy-side above 4042 into the 4048-4058 4H imbalance. Bias invalid if price breaks below 4005.",
+    "prediction_time": "08:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "04:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 12:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 62,
+    "today_daily_bias": "Bullish",
+    "safe_target": "4045-4052",
+    "invalidation": "4006",
+    "action": "Buy",
+    "reason": "4H swept liquidity at 4006 on 7/28 and printed a bullish shift with a higher high at 4042, followed by higher lows into 4020s. Expect continuation to rebalance into 4045-4052 supply/inefficiency. Bias invalid if 4006 swing low is breached.",
+    "prediction_time": "12:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "08:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 16:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 63,
+    "today_daily_bias": "Bearish",
+    "safe_target": "4028-4038",
+    "invalidation": "3988",
+    "action": "Buy",
+    "reason": "4H sell-side liquidity sweep to ~3994 with strong rejection and elevated volume; expecting retrace to rebalance 4028-4038 supply/inefficiency. Daily structure remains bearish, so treat this as a corrective pop; invalidated on clean break below ~3990 equal lows.",
+    "prediction_time": "16:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "12:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-29 20:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 66,
+    "today_daily_bias": "Bullish",
+    "safe_target": "4058-4070",
+    "invalidation": "3994.5",
+    "action": "Buy",
+    "reason": "4H swept sell-side below 4000 (3994.5) then showed strong displacement up to 4104.95, taking prior 4H highs and leaving bullish imbalance; expecting a retrace and continuation into 4058-4070. Bias fails if today\u2019s low is taken.",
+    "prediction_time": "20:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "16:00",
+    "prediction_date": "2026-07-29"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-30 00:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 70,
+    "today_daily_bias": "Bullish",
+    "safe_target": "4090-4100",
+    "invalidation": "4035",
+    "action": "Buy",
+    "reason": "Weekly is range-bound with support built near 4k. Daily 07-29 printed a strong up-close on high volume after sweeping the 07-28/07-29 lows (4006/3994), reclaiming the 4064 pivot. On 4H, a sharp bullish displacement to 4104.95 followed by a higher close at 4076.4 suggests continuation into overhead liquidity; expecting a push toward 4090-4100. Bias fails on loss of 4035 (last 4H pullback low).",
+    "prediction_time": "00:00",
+    "analysis_date": "2026-07-29",
+    "analysis_time": "20:00",
+    "prediction_date": "2026-07-30"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-30 04:00:00
+{
+    "4_hour_bias": "Bullish",
+    "confidence": 64,
+    "today_daily_bias": "Bullish",
+    "safe_target": "4075-4085",
+    "invalidation": "4035",
+    "action": "Buy",
+    "reason": "Weekly is inside/sideways; Daily (7/29) printed a strong bullish reversal after sweeping 3994. On 4H, a BOS to 4105 was followed by a retrace to 4050s that respected the 4035 higher low. The 00:00 candle likely rebalanced inefficiency; expecting the 04:00 candle to expand upward and raid buy-side liquidity above 4075/4083. Bias invalid if 4035 (prior 4H swing low) is broken.",
+    "prediction_time": "04:00",
+    "analysis_date": "2026-07-30",
+    "analysis_time": "00:00",
+    "prediction_date": "2026-07-30"
+}
+================================================================================
+Predicting NEXT 4H Candle: 2026-07-30 08:00:00
+{
+    "4_hour_bias": "Bearish",
+    "confidence": 66,
+    "today_daily_bias": "Bearish",
+    "safe_target": "4020-4010",
+    "invalidation": "4056",
+    "action": "Short",
+    "reason": "Weekly sideways-to-down; Daily still in 4k\u20134.1k range and trading below prior close. 4H shows failed breakout/liquidity sweep at 4105 followed by a market structure shift down and consecutive LL/LH candles. Expect a draw to sell-side liquidity near 4020-4010 (and potentially 4006). Bias invalid above the last 4H lower high at ~4056.",
+    "prediction_time": "08:00",
+    "analysis_date": "2026-07-30",
+    "analysis_time": "04:00",
+    "prediction_date": "2026-07-30"
+}
+====
